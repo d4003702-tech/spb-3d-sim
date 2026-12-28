@@ -1,5 +1,5 @@
 // Offline-First PWA Service Worker for Saint Petersburg 3D Simulator
-const APP_CACHE = 'spb-3d-app-v1';
+const APP_CACHE = 'spb-3d-app-v2';
 const TILE_CACHE = 'spb-3d-tiles-v1';
 
 self.addEventListener('install', (event) => {
@@ -41,8 +41,10 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 2. Local App Assets (JS, CSS, PBR textures, 3D GLB/GLTF models, HDRI, Earth): Cache-First for instant offline boot!
+  // 2. Local App Assets (JS, CSS, PBR textures, lightweight models): Cache-First for instant offline boot!
+  // Skip cloning multi-megabyte .glb/.bin/.hdr files in SW so iOS Safari never spikes RAM during fetch!
   if (isSameOrigin) {
+    if (/\.(glb|bin|hdr)$/i.test(url.pathname)) return;
     event.respondWith(
       caches.match(req).then((cached) => {
         if (cached) return cached;
