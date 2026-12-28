@@ -1,0 +1,19 @@
+{
+  "name": "Санкт-Петербург 3D — Симуляция 1:1",
+  "short_name": "СПб 3D",
+  "description": "Интерактивная 3D-симуляция Санкт-Петербурга 1:1 с метро, транспортом, F-22 и офлайн-режимом",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080d16",
+  "theme_color": "#080d16",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "lamp": {
+    "asset_id": "street_lamp_01",
+    "entry": "lamp/street_lamp_01_1k.gltf",
+    "source": "https://polyhaven.com/a/street_lamp_01"
+  },
+  "bench": {
+    "asset_id": "painted_wooden_bench",
+    "entry": "bench/painted_wooden_bench_1k.gltf",
+    "source": "https://polyhaven.com/a/painted_wooden_bench"
+  },
+  "bin": {
+    "asset_id": "metal_trash_can",
+    "entry": "bin/metal_trash_can_1k.gltf",
+    "source": "https://polyhaven.com/a/metal_trash_can"
+  }
+}
